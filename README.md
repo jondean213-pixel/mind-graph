@@ -8,7 +8,7 @@ Built with [Relate](https://relatedb.ai) (Neo4j) for the Relate by Neo4j Hackath
 
 ## Demo video
 
-https://vimeo.com/1248987269
+https://vimeo.com/1254550526/7adcd662b9
 
 ## How it uses Relate
 
